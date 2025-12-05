@@ -164,10 +164,10 @@ console.log('応用編Q5');
 let mixed = [4, '2', 5, '8', '9', 0, 1];
 
 for (let i = 0; i < mixed.length; i++) {
-  if (typeof mixed[i] === 'number' && mixed[i] % 2 == 0) {
-    console.log('even')
-  } else if (typeof mixed[i] === 'number' && mixed[i] % 2 == 1) {
+  if (typeof mixed[i] !== 'number') {
+    console.log('not number')
+  } else if (mixed[i] % 2 === 1) {
     console.log('odd')
   } else {
-    console.log('not number')
+    console.log('even')
 }}
