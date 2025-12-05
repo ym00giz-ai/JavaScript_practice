@@ -9,11 +9,9 @@ console.log('私のニックネームは' + nickname + 'です。年齢は' + ag
 console.log('Q2');
 let languages = ['JavaScript', 'PHP', 'Ruby', 'Python', 'Go'];
 
-function like() {
-  console.log('私の好きな言語は' + languages[0] + 'です。次は' + languages[3] + 'を勉強してみたいです。');
-}
+let templateText = `私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`;
 
-like();
+console.log(templateText);
 
 console.log('Q3');
 
