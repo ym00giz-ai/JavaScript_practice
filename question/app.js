@@ -50,7 +50,7 @@ console.log('Q5');
 
 let total = playerList[0].age + playerList[1].age + playerList[2].age;
 function average() {
-  console.log(total / 3);
+  console.log(total / playerList.length);
 }
 
 average();
