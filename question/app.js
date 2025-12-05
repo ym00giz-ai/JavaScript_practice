@@ -136,10 +136,10 @@ let random = Math.floor(Math.random() * 10);
 console.log(random);
 
 console.log('応用編Q2');
-function Callback() {
+function callback() {
   console.log('Hello World!');
 };
-setTimeout(Callback, 3000);
+setTimeout(callback, 3000);
 
 console.log('応用編Q3');
 let num =-1;
