@@ -44,7 +44,7 @@ let playerList = [
   },
 ];
 
-console.log(playerList[1].favorites[1])
+console.log(playerList[1].favorites[1]);
 
 console.log('Q5');
 
